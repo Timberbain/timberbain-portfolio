@@ -186,7 +186,7 @@ export default async function OGImage({ params }: { params: Promise<{ slug: stri
         }}
       >
         {/* Favicon icon */}
-        <img src={iconSrc} width="28" height="28" style={{ borderRadius: 6 }} />
+        <img src={iconSrc} alt="" width="28" height="28" style={{ borderRadius: 6 }} />
         <div
           style={{
             fontSize: 12,
