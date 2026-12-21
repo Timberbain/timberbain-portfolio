@@ -15,19 +15,20 @@ export const currentQuests: Quest[] = [
   {
     label: "BUILDING",
     value:
-      "While on paternity leave, I'm building a geo location based game in Godot using a custom map-tile server and realtime WS communication.",
+      "Back from paternity leave, I'm leveling up World of Conquest with multiplayer conquest support.",
     emoji: "⚒️",
   },
   {
     label: "STUDYING",
     value:
-      "With the recent developments in agentic AI, I'm exploring Claude Code and spec-driven development.",
+      "Harness engineering: building the guardrails, checks and feedback loops that let me ship code with AI agents without reviewing every line myself.",
     emoji: "📖",
   },
   {
     label: "INTO",
-    value: "Spring is just around the corner, so I'm gearing up for the barbecue season.",
-    emoji: "⌨️",
+    value:
+      "A newfound passion for Magic: The Gathering Commander. Always up for a four-player pod.",
+    emoji: "🃏",
   },
 ];
 
